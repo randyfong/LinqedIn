@@ -310,6 +310,12 @@ export function createMessageHandler(deps: WebhookDependencies & { getAgent: () 
 
 export function createWebhookServer(agent: Pick<WebhookAgent, 'handleWebhook'>): http.Server {
   return http.createServer((req, res) => {
+    if (req.method === 'GET' && req.url === '/healthz') {
+      res.writeHead(200, { 'Content-Type': 'application/json' });
+      res.end(JSON.stringify({ status: 'ok' }));
+      return;
+    }
+
     if (req.method === 'POST' && req.url === '/webhook') {
       const chunks: Buffer[] = [];
       req.on('data', (chunk: Buffer) => chunks.push(chunk));

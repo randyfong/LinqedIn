@@ -935,4 +935,13 @@ describe('createWebhookServer', () => {
     assert.equal(otherRes.status, 404);
     assert.equal(otherRes.body, 'Not found');
   });
+
+  it('returns 200 OK on GET /healthz', async () => {
+    const mockAgent = createMockAgent();
+    const server = createWebhookServer(mockAgent.agent);
+
+    const res = await invokeServer(server, 'GET', '/healthz');
+    assert.equal(res.status, 200);
+    assert.equal(res.body, JSON.stringify({ status: 'ok' }));
+  });
 });

@@ -227,6 +227,11 @@ export function createMessageHandler(deps) {
 }
 export function createWebhookServer(agent) {
     return http.createServer((req, res) => {
+        if (req.method === 'GET' && req.url === '/healthz') {
+            res.writeHead(200, { 'Content-Type': 'application/json' });
+            res.end(JSON.stringify({ status: 'ok' }));
+            return;
+        }
         if (req.method === 'POST' && req.url === '/webhook') {
             const chunks = [];
             req.on('data', (chunk) => chunks.push(chunk));
