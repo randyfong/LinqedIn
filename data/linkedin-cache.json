@@ -1,0 +1,449 @@
+{
+  "craig dennis": {
+    "dossier": {
+      "matchedName": "Craig Dennis",
+      "linkedinUrl": "https://www.linkedin.com/in/craigsdennis/",
+      "headline": "Developer Educator at Cloudflare",
+      "currentCompany": "Cloudflare",
+      "matchConfidence": "High",
+      "disambiguationOptions": [],
+      "howTheyCanHelp": [
+        {
+          "category": "Speaking & Content Collaboration",
+          "reasoning": "Craig creates developer education content (like AI Avenue) and focuses on AI tools and programmer productivity, aligning with Randy's expertise in AI agents, MCP tooling, and full-stack development.",
+          "confidence": 0.95
+        },
+        {
+          "category": "Cloudflare & Enterprise Tech Integration",
+          "reasoning": "As a Developer Educator at Cloudflare working on modern developer tooling and AI, Craig can provide insights or connections regarding enterprise infrastructure, Workers, and AI integrations relevant to Randy's app building.",
+          "confidence": 0.85
+        },
+        {
+          "category": "Community & Technical Networking",
+          "reasoning": "Craig is deeply embedded in developer communities and education, making him a great peer to connect with regarding hackathons, AI tooling trends, and technical collaborations.",
+          "confidence": 0.9
+        }
+      ],
+      "suggestedLinqReply": "Hi Craig, I've been following your developer education work and AI Avenue. I'm an iOS and full-stack engineer in SF currently building out MCP tooling and AI agent workflows. I'd love to connect, share notes on modern developer productivity and AI tools, and see if there are any opportunities to collaborate on content or tech down the road."
+    },
+    "cachedAt": "2026-12-17T22:12:56.329Z"
+  },
+  "sam altman": {
+    "dossier": {
+      "matchedName": "Sam Altman",
+      "linkedinUrl": null,
+      "headline": "CEO at OpenAI",
+      "currentCompany": "OpenAI",
+      "matchConfidence": "High",
+      "disambiguationOptions": [],
+      "howTheyCanHelp": [
+        {
+          "category": "AI Agent & Enterprise Partnerships",
+          "reasoning": "As CEO of OpenAI, Sam Altman oversees the ecosystem building advanced AI models and agent tooling. Randy's expertise in full-stack engineering with AI agents and MCP/FastMCP tooling aligns with enterprise AI integration needs.",
+          "confidence": 0.85
+        },
+        {
+          "category": "Startup & Entrepreneur Network",
+          "reasoning": "Given his background as former president of Y Combinator, Sam Altman is deeply connected to the entrepreneur and startup ecosystem that Randy targets for building apps and consulting services.",
+          "confidence": 0.8
+        },
+        {
+          "category": "Speaking & Distribution Opportunities",
+          "reasoning": "OpenAI and its broader network frequently highlight cutting-edge developers working with AI tooling, presenting potential avenues for speaking, writing, or technology distribution.",
+          "confidence": 0.75
+        }
+      ],
+      "suggestedLinqReply": "Hi Sam, I'm Randy Fong, a San Francisco-based senior full-stack and iOS engineer currently building advanced applications using AI agents and MCP tooling. Given your leadership at OpenAI and deep roots in the entrepreneur ecosystem, I'd love to connect regarding opportunities to collaborate on enterprise AI apps or scaling agent workflows. Let me know if you have 10 minutes to chat!"
+    },
+    "cachedAt": "2026-12-17T22:23:31.464Z"
+  },
+  "chuck bell": {
+    "dossier": {
+      "matchedName": "Chuck Bell",
+      "linkedinUrl": "https://www.linkedin.com/in/chuckbell",
+      "headline": "Self-employed",
+      "currentCompany": "Self-employed",
+      "matchConfidence": "Medium",
+      "disambiguationOptions": [
+        "Chuck Bell (IT Professional, San Francisco Bay Area)"
+      ],
+      "howTheyCanHelp": [
+        {
+          "category": "Enterprise IT Consulting & Contracting",
+          "reasoning": "Chuck's extensive background as an IT professional in the Bay Area aligns directly with Randy's enterprise consulting goals; Randy can pitch his full-stack and iOS engineering services for enterprise modernization projects or sub-contracting opportunities.",
+          "confidence": 0.8
+        },
+        {
+          "category": "AI & MCP Tooling Collaboration",
+          "reasoning": "As an independent IT professional, Chuck may be evaluating AI workflow tools; Randy can demo his recent MCP / FastMCP tooling and discuss how custom AI agents can automate enterprise IT infrastructure tasks.",
+          "confidence": 0.7
+        },
+        {
+          "category": "Bay Area Local Tech Networking",
+          "reasoning": "Both are based in the San Francisco Bay Area, making it pragmatic to connect for a coffee chat or local tech meetup to exchange leads on entrepreneur-focused app development and enterprise contract gigs.",
+          "confidence": 0.75
+        }
+      ],
+      "suggestedLinqReply": "Hi Chuck, fellow SF Bay Area tech independent here. I noticed your extensive IT background and wanted to connect. I specialize in full-stack, iOS, and AI agent engineering, currently building out MCP tooling and enterprise apps. Would love to grab a coffee or virtual chat sometime to compare notes on the local tech landscape."
+    },
+    "cachedAt": "2026-12-17T23:20:13.765Z"
+  },
+  "lia": {
+    "dossier": {
+      "matchedName": "Lia Mascia",
+      "linkedinUrl": null,
+      "headline": "Lead Delivery Manager, Strategic Accounts",
+      "currentCompany": "INSPYR Solutions",
+      "matchConfidence": "High",
+      "disambiguationOptions": [],
+      "howTheyCanHelp": [
+        {
+          "category": "Contract & Full-Time Placement",
+          "reasoning": "As a Lead Delivery Manager at INSPYR Solutions focusing on strategic accounts, Lia oversees high-level technical staffing and can place senior engineering talent like Randy into lucrative enterprise contract or full-time roles.",
+          "confidence": 0.95
+        },
+        {
+          "category": "Enterprise Client Network",
+          "reasoning": "INSPYR Solutions works with various enterprise clients needing specialized engineering support; Lia can match Randy's extensive iOS, full-stack, and AI agent background with enterprise projects.",
+          "confidence": 0.9
+        },
+        {
+          "category": "Recruitment Partnership",
+          "reasoning": "Lia's background in technical recruitment means she understands the value of niche skills like FastMCP tooling and AI agent development, positioning Randy as a prime candidate for specialized client requests.",
+          "confidence": 0.85
+        }
+      ],
+      "suggestedLinqReply": "Hi Lia, I saw your work leading delivery for strategic accounts at INSPYR Solutions. I'm a San Francisco-based senior full-stack, iOS, and AI agent developer (currently building with MCP tooling and full-stack coding agents). I'm open to high-impact enterprise contracts and full-time roles. I'd love to connect and discuss how my background aligns with any upcoming technical openings your team is managing."
+    },
+    "cachedAt": "2026-12-17T22:52:09.945Z"
+  },
+  "christopher brox": {
+    "dossier": {
+      "matchedName": "Christopher Brox",
+      "linkedinUrl": "https://www.linkedin.com/in/christopherbrox",
+      "headline": "Product, Antigravity",
+      "currentCompany": "Google DeepMind",
+      "matchConfidence": "High",
+      "disambiguationOptions": [],
+      "howTheyCanHelp": [
+        {
+          "category": "AI Agent & MCP Tooling Collaboration",
+          "reasoning": "Christopher builds autonomous AI agents and self-shipping software at Google DeepMind (Antigravity), aligning directly with Randy's active work in MCP/FastMCP tooling and AI agent development.",
+          "confidence": 0.95
+        },
+        {
+          "category": "Enterprise App & Product Strategy",
+          "reasoning": "With his background founding Kimiko and working in the Office of the CEO at Twilio, Christopher brings high-level enterprise product insights that can advise Randy on building apps for entrepreneurs and enterprise.",
+          "confidence": 0.85
+        },
+        {
+          "category": "Contract & Technical Networking",
+          "reasoning": "As a product leader at Google DeepMind, Christopher is well-positioned to connect Randy with advanced engineering peers, contract opportunities, or specialized AI distribution channels.",
+          "confidence": 0.8
+        }
+      ],
+      "suggestedLinqReply": "Hi Christopher, I saw your work building autonomous AI agents on the Antigravity team at Google DeepMind. I'm an iOS and full-stack engineer in SF currently building with MCP/FastMCP tooling and AI coding agents. I'd love to connect, share notes on agentic workflows, and hear about what you're building."
+    },
+    "cachedAt": "2026-12-17T22:55:08.379Z"
+  },
+  "cole dumanski": {
+    "dossier": {
+      "matchedName": "Cole Dumanski",
+      "linkedinUrl": null,
+      "headline": "Software Developer / AI Intern",
+      "currentCompany": "Theory Ventures",
+      "matchConfidence": "High",
+      "disambiguationOptions": [],
+      "howTheyCanHelp": [
+        {
+          "category": "AI Agent & MCP Tooling Collaboration",
+          "reasoning": "Cole has hands-on experience building LLM and search workflows at Theory Ventures, overlapping directly with Randy's work on MCP/FastMCP tooling and AI agent development. Next step: reach out to share Randy's FastMCP repositories and discuss potential open-source or technical collaboration on developer tooling.",
+          "confidence": 0.9
+        },
+        {
+          "category": "Enterprise AI & Data Workflow Insights",
+          "reasoning": "Cole worked on AI augmentation projects like automating board deck data extraction, which aligns with Randy's focus on enterprise apps and data-heavy systems (e.g., Weaviate writing). Next step: ask Cole for a brief chat to compare notes on enterprise document processing and vector search pipelines.",
+          "confidence": 0.85
+        },
+        {
+          "category": "Venture Capital & Portfolio Networking",
+          "reasoning": "As a former intern at Theory Ventures, Cole has an inside view of early-stage enterprise and AI startup ecosystems that frequently hire senior full-stack and iOS contractors. Next step: ask Cole for insights on which Theory Ventures portfolio companies might currently need senior contractor help building out their mobile or AI agent apps.",
+          "confidence": 0.8
+        }
+      ],
+      "suggestedLinqReply": "Hey Cole, saw your background in LLMs and data workflows at Theory Ventures. I'm a senior full-stack and iOS dev in SF currently building out MCP/FastMCP tooling and AI agent apps. Would love to compare notes on LLM workflows and enterprise data extraction sometime—open to a quick virtual coffee?"
+    },
+    "cachedAt": "2026-12-17T23:01:18.999Z"
+  },
+  "charles bell": {
+    "dossier": {
+      "matchedName": "Charles Bell",
+      "linkedinUrl": "https://www.linkedin.com/in/chuckbell",
+      "headline": "Building things at SpaceX",
+      "currentCompany": "SpaceX",
+      "matchConfidence": "Medium",
+      "disambiguationOptions": [
+        "Charles Bell (SpaceX)"
+      ],
+      "howTheyCanHelp": [
+        {
+          "category": "Enterprise App Development & Internal Tools",
+          "reasoning": "Charles builds heavy hardware and manufacturing infrastructure at SpaceX Starbase, which relies heavily on internal tracking apps, inventory systems, and enterprise data workflows. Randy can pitch his full-stack and iOS engineering background to build bespoke internal enterprise tooling or apps for hardware teams.",
+          "confidence": 0.85
+        },
+        {
+          "category": "AI Agent & MCP Tooling Integration",
+          "reasoning": "SpaceX engineering operations increasingly demand automation and efficient data retrieval. Randy can share his recent work with FastMCP tooling and AI coding agents to explore how custom Model Context Protocol servers could streamline data integration for heavy manufacturing workflows.",
+          "confidence": 0.8
+        },
+        {
+          "category": "Technical Peer Collaboration in Aerospace Tech",
+          "reasoning": "As a senior developer based in SF connecting with a hard-tech builder at SpaceX, Randy can exchange insights on building high-performance systems. Randy can ask Charles about the specific software bottlenecks faced by Starbase manufacturing teams to inform his independent app development for enterprise clients.",
+          "confidence": 0.75
+        }
+      ],
+      "suggestedLinqReply": "Hi Charles, came across your profile while looking at heavy manufacturing and engineering operations out of Starbase. I'm an iOS and full-stack engineer based in SF, currently building enterprise tools and experimenting with AI agent / MCP tooling. Would love to connect and hear a bit about the software and internal app challenges you face on the Super Heavy booster side of things."
+    },
+    "cachedAt": "2026-12-17T23:10:49.804Z"
+  },
+  "will ellis": {
+    "dossier": {
+      "matchedName": "Will Ellis",
+      "linkedinUrl": null,
+      "headline": "Accountant",
+      "currentCompany": "Attune / Will Ellis and King Mills",
+      "matchConfidence": "Medium",
+      "disambiguationOptions": [
+        "Will Ellis, Chartered Accountant at Attune / Will Ellis and King Mills (Cambridge, UK)"
+      ],
+      "howTheyCanHelp": [
+        {
+          "category": "Financial & Tax Compliance for Consulting",
+          "reasoning": "As a UK-based chartered accountant, Will can advise Randy on cross-border tax compliance, setting up optimal contracting structures, and managing invoicing for international enterprise consulting clients. Next step: Ask Will for a brief exploratory call to review optimal contracting setups for taking on UK/European enterprise clients while based in San Francisco.",
+          "confidence": 0.85
+        },
+        {
+          "category": "Fintech & Enterprise Accounting Software Integrations",
+          "reasoning": "Will works closely with financial workflows at Attune, presenting a potential product feedback or integration angle for Randy's full-stack and MCP (Model Context Protocol) AI agent tooling. Next step: Pitch a demo of Randy's MCP/FastMCP tooling applied to automating accounting data pipelines or client support workflows.",
+          "confidence": 0.7
+        },
+        {
+          "category": "UK & European Entrepreneur Network Access",
+          "reasoning": "Will serves diverse entrepreneurial and enterprise clients through his practice, offering potential introductions to founders and business owners scaling operations in the UK. Next step: Inquire if any of Will's entrepreneurial clients are currently seeking custom iOS apps or full-stack engineering support for enterprise expansion.",
+          "confidence": 0.65
+        }
+      ],
+      "suggestedLinqReply": "Hi Will, I came across your profile and noticed your background in accounting and working with entrepreneurs and enterprise clients through Attune. I'm a senior full-stack and iOS engineer based in San Francisco, currently building apps and AI agent tooling (like MCP/FastMCP) for businesses. I'd love to connect—especially to compare notes on the financial and compliance side of taking on international consulting work, or to explore if any of your clients are looking for custom app development or automation support. Let's connect!"
+    },
+    "cachedAt": "2026-12-17T23:21:43.671Z"
+  },
+  "theresa anoje": {
+    "dossier": {
+      "matchedName": "Theresa Anoje",
+      "linkedinUrl": null,
+      "headline": "Founder & CEO at Remotely Good",
+      "currentCompany": "Remotely Good",
+      "matchConfidence": "High",
+      "disambiguationOptions": [],
+      "howTheyCanHelp": [
+        {
+          "category": "Contract iOS or Full-Stack Engineering for AI Platforms",
+          "reasoning": "Remotely Good is an AI-powered job board and platform; Randy can offer his extensive iOS and full-stack engineering expertise to help scale their platform architecture, specifically pitching a contract or consulting role to build out their mobile presence or optimize their AI agent workflows.",
+          "confidence": 0.9
+        },
+        {
+          "category": "AI Agents and MCP Tooling Integration",
+          "reasoning": "Since Remotely Good utilizes AI matching for mission-driven jobs, Randy can propose integrating his MCP / FastMCP tooling or custom AI agent workflows to improve their candidate-to-job matching algorithms, offering a technical demo of his recent hackathon or agent projects.",
+          "confidence": 0.85
+        },
+        {
+          "category": "Mission-Driven Founder Networking & Enterprise Leads",
+          "reasoning": "As a prominent founder in the San Francisco tech and mission-driven space, Theresa is well-connected with startups and enterprises hiring full-stack talent; Randy can ask for introductions to tech leadership teams at B Corps or nonprofits looking for senior engineering consultants.",
+          "confidence": 0.8
+        }
+      ],
+      "suggestedLinqReply": "Hi Theresa, great connecting with you! I'm a senior full-stack and iOS engineer based here in SF, currently building apps for entrepreneurs and enterprise, as well as experimenting with AI agent and MCP tooling. Given that Remotely Good is an AI-powered platform, I'd love to chat about your current tech stack and explore any potential contract or consulting ways I could support your engineering roadmap. Let's grab a quick coffee if you're around SF!"
+    },
+    "cachedAt": "2026-12-17T23:22:37.352Z"
+  },
+  "willellis1987": {
+    "dossier": {
+      "matchedName": "willellis1987",
+      "linkedinUrl": "https://www.linkedin.com/in/willellis1987",
+      "headline": "LinkedIn Profile",
+      "currentCompany": null,
+      "matchConfidence": "Ambiguous",
+      "disambiguationOptions": [
+        "Verify Will Ellis's current company and engineering focus via LinkedIn before reaching out.",
+        "Check if Will Ellis is involved in enterprise software or iOS development in the San Francisco bay area."
+      ],
+      "howTheyCanHelp": [
+        {
+          "category": "Contract or Full-Time Engineering Roles",
+          "reasoning": "Explore if Will's current engineering organization has needs for senior iOS, full-stack, or AI agent development, with the concrete next step of sharing Randy's BinPulse and FastMCP tooling experience.",
+          "confidence": 0.5
+        },
+        {
+          "category": "Technical Collaboration on AI & MCP Projects",
+          "reasoning": "Connect over shared interests in developer tools and AI engineering, with the specific goal of discussing Model Context Protocol (MCP) implementations and collaborating on coding agent workflows.",
+          "confidence": 0.6
+        },
+        {
+          "category": "Hackathon and Innovation Opportunities",
+          "reasoning": "Determine if Will participates in local San Francisco hackathons or tech communities, proposing a team-up for upcoming AI or enterprise app-building events.",
+          "confidence": 0.5
+        }
+      ],
+      "suggestedLinqReply": "Hi Will, came across your profile and noticed you're active in the tech space. I'm a senior full-stack and iOS engineer in SF currently building apps for entrepreneurs/enterprises and working on MCP tooling and AI agents. Would love to connect and chat about what you're currently working on!"
+    },
+    "cachedAt": "2026-12-17T23:24:49.406Z"
+  },
+  "henry n.": {
+    "dossier": {
+      "matchedName": "Henry N.",
+      "linkedinUrl": "https://www.linkedin.com/in/hngotech",
+      "headline": "asmbld",
+      "currentCompany": "asmbld",
+      "matchConfidence": "High",
+      "disambiguationOptions": [],
+      "howTheyCanHelp": [
+        {
+          "category": "Contract or Full-Time Roles via Recruiting Expertise",
+          "reasoning": "Henry has spent 10 years in EPD (Engineering, Product, Design) Recruiting and is currently building in the San Francisco Bay Area. The concrete next step is to ask Henry for advice or potential client introductions for enterprise iOS and full-stack engineering contract roles where his decade of recruiting network is directly applicable.",
+          "confidence": 0.95
+        },
+        {
+          "category": "Enterprise & Startup App Collaboration",
+          "reasoning": "Given Henry's background at Cornell Law School and building 'asmbld' (likely a workplace/productivity tool related to Slack given his summary), there is a strong overlap with Randy's goal of building apps for entrepreneurs and enterprise. The concrete ask is to demo Randy's BinPulse or MCP tooling to explore technical integrations or workflow automation collaboration.",
+          "confidence": 0.85
+        },
+        {
+          "category": "SF Bay Area Founder & Builder Network",
+          "reasoning": "Both Randy and Henry are based in the San Francisco Bay Area startup ecosystem. The concrete next step is to invite Henry to a virtual coffee or local SF meetup to discuss AI agent workflows, FastMCP tooling, and shared hackathon or technical peer connections.",
+          "confidence": 0.9
+        }
+      ],
+      "suggestedLinqReply": "Hi Henry, noticed your extensive EPD recruiting background and what you're building with asmbld here in SF. I'm an iOS and full-stack engineer currently building apps for enterprise and entrepreneurs, alongside working with AI agents and FastMCP tooling. Would love to connect and share notes on the SF builder scene—are you open to a quick virtual coffee sometime soon?"
+    },
+    "cachedAt": "2026-12-17T23:32:16.627Z"
+  },
+  "adam chan": {
+    "dossier": {
+      "matchedName": "Adam Chan",
+      "linkedinUrl": "https://www.linkedin.com/in/adam-chan",
+      "headline": "Founder & Builder at HackerSquad | Ex-Google, Apple, Weaviate",
+      "currentCompany": "HackerSquad",
+      "matchConfidence": "High",
+      "disambiguationOptions": [],
+      "howTheyCanHelp": [
+        {
+          "category": "Vector Database Content & Technical Writing",
+          "reasoning": "Adam's background at Weaviate directly overlaps with Randy's active project writing for Weaviate. The concrete next step is to ask Adam for a quick review of Randy's current Weaviate draft or an introduction to the Weaviate DevRel team for publishing collaboration.",
+          "confidence": 0.95
+        },
+        {
+          "category": "Hackathon & Community Collaboration",
+          "reasoning": "Adam runs HackerSquad and has deep ties to the SF hackathon scene, while Randy actively participates in hackathons and AI agent projects. The concrete next step is to pitch joining forces on an upcoming AI/MCP hackathon team or sponsoring/judging at HackerSquad events.",
+          "confidence": 0.9
+        },
+        {
+          "category": "Enterprise & Startup Consulting Leads",
+          "reasoning": "Given Adam's pedigree (ex-Google, Apple) and current founder status, he frequently advises startups needing senior engineering. The concrete next step is to demo Randy's recent FastMCP tooling and ask Adam to keep Randy in mind for fractional full-stack or iOS consulting roles in his network.",
+          "confidence": 0.85
+        }
+      ],
+      "suggestedLinqReply": "Hi Adam, noticed your background at Weaviate and Apple—I'm a senior full-stack and iOS engineer in SF currently working on Weaviate writing pieces and FastMCP tooling. Since you're building HackerSquad and deeply embedded in the AI/dev ecosystem here, I'd love to grab a coffee to swap notes on vector DB use cases and see if there's any overlap with some of the agentic apps I'm building."
+    },
+    "cachedAt": "2026-12-17T23:56:04.021Z"
+  },
+  "sankung fatty": {
+    "dossier": {
+      "matchedName": "Sankung Fatty",
+      "linkedinUrl": "https://www.linkedin.com/in/sankung-fatty-56627823a",
+      "headline": "Rassket",
+      "currentCompany": "Rassket",
+      "matchConfidence": "High",
+      "disambiguationOptions": [],
+      "howTheyCanHelp": [
+        {
+          "category": "Startup & Founder Collaboration",
+          "reasoning": "Both Randy and Sankung are local San Francisco founders and builders (Randy with BinPulse and enterprise apps; Sankung with Rassket and USF background). Randy can pitch an exchange of insights on building apps for entrepreneurs, potentially exploring advisory or contract engineering support for Rassket's product roadmap.",
+          "confidence": 0.85
+        },
+        {
+          "category": "AI Agent & Technical Networking",
+          "reasoning": "Sankung focuses on technology-driven research and building, aligning with Randy's active work in AI agents, MCP tooling, and full-stack development. Randy can reach out to demo his recent FastMCP/AI coding agent tooling and discuss technical architectures over coffee in San Francisco.",
+          "confidence": 0.8
+        },
+        {
+          "category": "Ecosystem & Hackathon Opportunities",
+          "reasoning": "Given their shared SF location and entrepreneurial focus, Sankung is well-positioned within local founder circles. Randy can ask for introductions to other SF-based startup founders or collaborators for upcoming hackathons and enterprise app projects.",
+          "confidence": 0.75
+        }
+      ],
+      "suggestedLinqReply": "Hi Sankung, saw you're building Rassket right here in SF. I'm an iOS and full-stack developer working on AI agents and enterprise apps (like BinPulse and MCP tooling). Always great to connect with fellow local founders and builders—would love to grab a coffee sometime and compare notes on what you're building."
+    },
+    "cachedAt": "2026-12-18T00:03:19.572Z"
+  },
+  "matthew robbins": {
+    "dossier": {
+      "matchedName": "Matthew Robbins",
+      "linkedinUrl": "https://www.linkedin.com/in/matthewrdev/",
+      "headline": "Co-Founder",
+      "currentCompany": "Ansight",
+      "matchConfidence": "High",
+      "disambiguationOptions": [],
+      "howTheyCanHelp": [
+        {
+          "category": "AI Agent & MCP Tooling Collaboration",
+          "reasoning": "Since Matthew co-founded Ansight, a platform connecting coding agents to live apps for real-time inspection, there is a direct technical overlap with Randy's work on MCP/FastMCP tooling and AI agent development. Randy can reach out to demo his FastMCP projects and propose a technical collaboration or integration between Ansight and Randy's AI agent workflows.",
+          "confidence": 0.95
+        },
+        {
+          "category": "Enterprise App Development & Consulting Leads",
+          "reasoning": "Ansight serves enterprise and developer use cases, meaning Matthew is deeply plugged into companies building complex applications with coding agents. Randy can leverage this relationship to ask for introductions to enterprise clients looking for a senior full-stack and iOS engineer to build or scale their agent-driven applications.",
+          "confidence": 0.88
+        },
+        {
+          "category": "Content, Speaking & Hackathon Partnerships",
+          "reasoning": "Given Matthew's background in building developer tools for live app inspection, he is likely involved in technical community events, hackathons, or developer-focused content. Randy can pitch joining forces for an upcoming AI/agent hackathon project or co-authoring technical content around connecting coding agents to enterprise apps.",
+          "confidence": 0.82
+        }
+      ],
+      "suggestedLinqReply": "Hi Matthew, I saw you're co-founding Ansight and connecting coding agents to live apps for real-time debugging. Given my background building full-stack apps and working heavily with MCP/FastMCP tooling and AI agents here in SF, I'd love to connect. Are you open to a quick chat about your approach to live app inspection, or exploring ways we might collaborate on agent tooling?"
+    },
+    "cachedAt": "2026-12-18T00:05:24.611Z"
+  },
+  "carson lehmann": {
+    "dossier": {
+      "matchedName": "Carson Lehmann",
+      "linkedinUrl": null,
+      "headline": "Lead Guide",
+      "currentCompany": "Alpha School San Francisco",
+      "matchConfidence": "Medium",
+      "disambiguationOptions": [
+        "Carson Lehmann, Lead Guide at Alpha School San Francisco",
+        "Carson Lehmann with background in AmeriCorps, Google, and mentorship"
+      ],
+      "howTheyCanHelp": [
+        {
+          "category": "EdTech App Development & Consulting",
+          "reasoning": "Alpha School utilizes advanced educational technology and personalized learning models. Randy can pitch his iOS and full-stack engineering background to build custom internal applications or student-facing tools for Alpha School, with the concrete next step of offering a brief technical audit or prototype demo for their software stack.",
+          "confidence": 0.85
+        },
+        {
+          "category": "AI Agent & Workflow Automation Integration",
+          "reasoning": "As a Lead Guide managing innovative educational operations, Carson deals with administrative workflows that could benefit from AI agents. Randy can propose building customized MCP / FastMCP tooling to automate administrative tasks for guides, with the exact ask of setting up a 15-minute discovery call to demo workflow automation.",
+          "confidence": 0.8
+        },
+        {
+          "category": "Local San Francisco Tech & Education Network",
+          "reasoning": "Given Carson's background spanning Google and innovative education in San Francisco, he is connected to the local tech and mentorship ecosystem. Randy can ask Carson for introductions to local startup founders or enterprise leaders looking for senior full-stack and iOS contractors.",
+          "confidence": 0.75
+        }
+      ],
+      "suggestedLinqReply": "Hi Carson, great connecting with you here in SF! Given your work at Alpha School and background with Google and education, I'd love to chat. I'm a senior full-stack and iOS developer based locally, currently building apps for entrepreneurs and enterprise, as well as working with AI agents and MCP tooling. Would love to swap notes on tech and education—are you open to a quick coffee or virtual chat sometime soon?"
+    },
+    "cachedAt": "2026-12-18T00:07:11.837Z"
+  }
+}

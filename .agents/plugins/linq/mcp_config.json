@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "linq": {
+      "command": "npx",
+      "args": ["-y", "@linqapp/sdk-mcp@latest"]
+    }
+  }
+}

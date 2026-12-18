@@ -1,0 +1,53 @@
+---
+description: Linq messaging conventions — apply when writing code that sends or receives iMessage, RCS, or SMS through Linq, or that uses @linqapp/sdk, the linq CLI, or api.linqapp.com
+alwaysApply: false
+---
+
+# Linq conventions
+
+## Always
+
+- Phone numbers are E.164 (`+14155551234`). Convert them yourself; never ask the user to reformat.
+- Verify webhook signatures on every inbound webhook. Use `client.webhooks.unwrap(rawBody, { headers })` — the SDK implements Standard Webhooks and both verifies and parses. Do not hand-roll HMAC: the signed content is `{webhook-id}.{webhook-timestamp}.{body}`, base64, keyed on the base64-decoded secret, and a naive HMAC of the body alone rejects every real delivery.
+- Honor opt-outs, and let Linq enforce them. While a recipient is opted out, every send to them is rejected with `403`, code `2024`, before the message is queued — across every chat and every line on the account. Gate on the chat's `health_status.status` reading `OPTED_OUT` rather than tracking opt-in state yourself: it clears the moment they reply again with anything that is not itself a stop keyword, so there is no opt-in keyword to teach. One "we have stopped — reply any time to resume" note can still go out with `override_optout: true` set on that single request; it does not lift the block, and each use is recorded.
+- Catch conversational stop requests yourself. Linq blocks the exact keywords only — `STOP`, `UNSUBSCRIBE`, `OPTOUT`, `CANCEL`, `END`, `QUIT` as the entire message, matched case-sensitively, plus `OPT OUT` in any casing with or without a space or hyphen. "please stop messaging me" is not blocked, and honoring it is the application's job.
+- Prefer letting the platform select a sending line over hardcoding a `from` — it fails over between lines.
+- Read the signals before sending at volume. Every chat carries `health_status`; every line carries `reputation.state` on `GET /v3/phone_numbers`. `WATCH` needs no action. Slow down on `NEEDS_ATTENTION`, pause outbound on `DELIVERY_LIMITED`, and subscribe to `phone_number.status_updated` (read `new_state`, falling back to the legacy `new_reputation` when it is missing) instead of polling. `reputation.status` (`AT_RISK` / `CRITICAL`) is the legacy field derived from `state`; gate on `state`. Keep recipients on a Needs Attention line rather than moving them to escape the state. Improve engagement and let the line recover.
+
+## Never
+
+- Never build one-way blasts, cold outreach, or notification-only flows. iMessage is a conversational channel; broadcast patterns get a line flagged by Apple and can shut the account down. If the user asks for a blast, propose a conversational design that does the same job.
+- Never write an API key to a file. Use `linq tokens show --copy`, or an environment variable.
+
+## Line tier — detect, never assume
+
+Free lines carry restrictions that paid dedicated lines do not. Determine which before applying either.
+
+`linq whoami --json` may return `tier` and `line`, both strings. You need **both** — the CLI collapses Shared and Sandbox into `"Free"`, and Sandbox and Paid into `"Dedicated"`, so neither field alone identifies the account:
+
+| `tier` | `line` | Meaning | Restrictions |
+|---|---|---|---|
+| `"Paid"` | `"Dedicated"` | Paid dedicated line | None of the below |
+| `"Free"` | `"Shared"` | Free shared line | Inbound-first, plus a contact cap. See the `linq-quickstart` skill. |
+| `"Free"` | `"Dedicated"` | Sandbox | Inbound-first |
+| *absent* | *absent* | Unknown — the local profile has no account label | **Assume the strictest case.** Treat it as inbound-first until proven otherwise. |
+
+Both keys are **omitted entirely** when the local profile has no account label, which is common — a token-only login returns just `{"apiKey": "..."}`. Never treat an absent `tier` as `"Paid"`; branch on the value being present first, and if it is not, do not send to anyone who has not messaged the line.
+
+`whoami` reads the local config and never calls the API, so it succeeds even with a revoked or expired token. To confirm the credential actually works, use `linq doctor`.
+
+Note that `whoami`'s `apiKey` field is **masked** — it is a display preview, not a usable credential. To get the real token, use `linq tokens show --json`.
+
+## Errors worth recognizing
+
+- `403`, code `2024`, "Recipient asked you to stop messaging them" — this recipient is opted out. Nothing was queued. Do not retry, and do not try another line; the block covers every line on the account. See the opt-out rule above for the one exception.
+- `403`, code `2008`, "Recipient not allowed" — the line is sandbox or shared and this recipient has not messaged it first. Have them text the line. Do **not** retry with a different sender; the sender is not the problem. `linq contacts add` is the remedy on a **Shared** line only — it hard-errors on Sandbox and Paid.
+- `429` — read the `Retry-After` header. There are no `X-RateLimit-*` headers on this API.
+- Error bodies nest their detail: `{ success, error: { status, code, message, doc_url }, trace_id }`. Read `error.code`, not a top-level `code`. Fetch the `doc_url` before guessing.
+
+## Tools
+
+If the Linq MCP server is available, prefer it over guessing at the API:
+
+- `search_docs` — find the right method and its parameters before writing code.
+- `execute` — run TypeScript against an authenticated client. Real calls send real messages; confirm with the user first.
